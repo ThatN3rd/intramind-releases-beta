@@ -1,5 +1,12 @@
 [
   {
+    "version": "2.0.1",
+    "changes": [
+      "Fixed: the updater checks the new version the same way on every server, and records why if a check fails, so a healthy update is no longer undone on some servers.",
+      "Fixed: when you type an order and name a part in the plural or add a word after its number (\"compressors\", \"0.008.1232.1 plates\"), IntraMind now finds the part."
+    ]
+  },
+  {
     "version": "2.0.0",
     "changes": [
       "Fixed: the updater now writes the tier setting in the form every version understands, so an install set up as Insight keeps the right sign-in rules."

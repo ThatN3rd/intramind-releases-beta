@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0-beta",
+  "version": "2.0.1-beta",
   "zip_url": "https://raw.githubusercontent.com/ThatN3rd/intramind-releases-beta/main/intramind-release.zip",
-  "sha256": "6c997de4e06a7a9fba0743124e481bd0eba56ab260d97a18b806adcb6f9fc6aa",
-  "whats_new": "- Fixed: the updater now writes the tier setting in the form every version understands, so an install set up as Insight keeps the right sign-in rules."
+  "sha256": "f9f2e5f751660eb2c8947f93b8e2aa01137063c576170cba4841aedbd7952d0f",
+  "whats_new": "- Fixed: the updater checks the new version the same way on every server, and records why if a check fails, so a healthy update is no longer undone on some servers.\n- Fixed: when you type an order and name a part in the plural or add a word after its number (\"compressors\", \"0.008.1232.1 plates\"), IntraMind now finds the part."
 }
