@@ -1,5 +1,11 @@
 [
   {
+    "version": "2.0.2",
+    "changes": [
+      "Changed: when installing, the INTRAMIND user in EBMS is now optional. Type SKIP at the check to go on without it; everyone signs in with their own EBMS user."
+    ]
+  },
+  {
     "version": "2.0.1",
     "changes": [
       "Fixed: the updater checks the new version the same way on every server, and records why if a check fails, so a healthy update is no longer undone on some servers.",

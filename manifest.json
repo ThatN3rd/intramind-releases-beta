@@ -1,6 +1,6 @@
 {
-  "version": "2.0.1-beta",
+  "version": "2.0.2-beta",
   "zip_url": "https://raw.githubusercontent.com/ThatN3rd/intramind-releases-beta/main/intramind-release.zip",
-  "sha256": "f9f2e5f751660eb2c8947f93b8e2aa01137063c576170cba4841aedbd7952d0f",
-  "whats_new": "- Fixed: the updater checks the new version the same way on every server, and records why if a check fails, so a healthy update is no longer undone on some servers.\n- Fixed: when you type an order and name a part in the plural or add a word after its number (\"compressors\", \"0.008.1232.1 plates\"), IntraMind now finds the part."
+  "sha256": "110dcb80cd33dba75cc4e94603dd7e287b47db180ea8ba70a1a7b41a1c653db4",
+  "whats_new": "- Changed: when installing, the INTRAMIND user in EBMS is now optional. Type SKIP at the check to go on without it; everyone signs in with their own EBMS user."
 }
