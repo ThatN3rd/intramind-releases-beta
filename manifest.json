@@ -1,6 +1,6 @@
 {
-  "version": "2.0.5-beta",
+  "version": "2.0.6-beta",
   "zip_url": "https://raw.githubusercontent.com/ThatN3rd/intramind-releases-beta/main/intramind-release.zip",
-  "sha256": "00a618cee402d8bae674bf7bc7300c0c522387214267bbb05411f66ef0d36666",
-  "whats_new": "- Fixed: self-service installs now get the database password from the portal as intended. The request was being blocked, so the installer always fell back to asking for the password.\n- Changed: the installer no longer asks for the Postgres administrator name; it always uses postgres."
+  "sha256": "4e9e46669357751602a781abe5688208e2dd9c57fc1f94fdeecb012368280b98",
+  "whats_new": "- Fixed: Assist no longer asks you to check a part when the document's part number and name both match the part in EBMS. It still asks when the names differ.\n- Fixed: a saved draft in the Review list now says what it was saved as, for example \"Saved as PO 210624\", instead of \"Not saved yet\".\n- Fixed: the part search list under a line's Item box is wide enough to read in the side panel.\n- Fixed: when Save is greyed because a section is still open, the note under it names that section and takes you to it, and pressing Done no longer leaves the parts list open when nothing in it needs a choice."
 }

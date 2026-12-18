@@ -1,5 +1,14 @@
 [
   {
+    "version": "2.0.6",
+    "changes": [
+      "Fixed: Assist no longer asks you to check a part when the document's part number and name both match the part in EBMS. It still asks when the names differ.",
+      "Fixed: a saved draft in the Review list now says what it was saved as, for example \"Saved as PO 210624\", instead of \"Not saved yet\".",
+      "Fixed: the part search list under a line's Item box is wide enough to read in the side panel.",
+      "Fixed: when Save is greyed because a section is still open, the note under it names that section and takes you to it, and pressing Done no longer leaves the parts list open when nothing in it needs a choice."
+    ]
+  },
+  {
     "version": "2.0.5",
     "changes": [
       "Fixed: self-service installs now get the database password from the portal as intended. The request was being blocked, so the installer always fell back to asking for the password.",
