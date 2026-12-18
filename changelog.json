@@ -1,5 +1,12 @@
 [
   {
+    "version": "2.0.5",
+    "changes": [
+      "Fixed: self-service installs now get the database password from the portal as intended. The request was being blocked, so the installer always fell back to asking for the password.",
+      "Changed: the installer no longer asks for the Postgres administrator name; it always uses postgres."
+    ]
+  },
+  {
     "version": "2.0.4",
     "changes": [
       "Changed: self-service installs set up the database automatically from your EBMS serial; no need to find the Postgres admin password. If that cannot be done, the installer still asks for the password as before.",
