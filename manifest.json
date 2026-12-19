@@ -1,6 +1,6 @@
 {
-  "version": "2.0.6-beta",
+  "version": "2.0.7-beta",
   "zip_url": "https://raw.githubusercontent.com/ThatN3rd/intramind-releases-beta/main/intramind-release.zip",
-  "sha256": "4e9e46669357751602a781abe5688208e2dd9c57fc1f94fdeecb012368280b98",
-  "whats_new": "- Fixed: Assist no longer asks you to check a part when the document's part number and name both match the part in EBMS. It still asks when the names differ.\n- Fixed: a saved draft in the Review list now says what it was saved as, for example \"Saved as PO 210624\", instead of \"Not saved yet\".\n- Fixed: the part search list under a line's Item box is wide enough to read in the side panel.\n- Fixed: when Save is greyed because a section is still open, the note under it names that section and takes you to it, and pressing Done no longer leaves the parts list open when nothing in it needs a choice."
+  "sha256": "baf1b716de6262f8f717b27b3862de6c95ebb7ad68b9d4d0e4afc1f562ccb5a3",
+  "whats_new": "- Fixed: asking for the lines on a purchase order with their cost now shows each item's unit cost. It used to show $0.00 for lines not yet received.\n- Fixed: when the data has changed since an earlier answer, IntraMind says it is showing the current data instead of guessing why it changed."
 }

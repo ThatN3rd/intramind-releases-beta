@@ -1,5 +1,12 @@
 [
   {
+    "version": "2.0.7",
+    "changes": [
+      "Fixed: asking for the lines on a purchase order with their cost now shows each item's unit cost. It used to show $0.00 for lines not yet received.",
+      "Fixed: when the data has changed since an earlier answer, IntraMind says it is showing the current data instead of guessing why it changed."
+    ]
+  },
+  {
     "version": "2.0.6",
     "changes": [
       "Fixed: Assist no longer asks you to check a part when the document's part number and name both match the part in EBMS. It still asks when the names differ.",
