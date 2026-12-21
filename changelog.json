@@ -1,5 +1,11 @@
 [
   {
+    "version": "2.0.8",
+    "changes": [
+      "Fixed: the activity log on your IntraMind server keeps days of real activity again. Routine status checks from Lumetra's monitoring are no longer written to it every 30 seconds; failed checks are still recorded."
+    ]
+  },
+  {
     "version": "2.0.7",
     "changes": [
       "Fixed: asking for the lines on a purchase order with their cost now shows each item's unit cost. It used to show $0.00 for lines not yet received.",
