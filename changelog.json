@@ -1,5 +1,59 @@
 [
   {
+    "version": "2.0.14",
+    "changes": [
+      "Security: IntraMind now follows your EBMS security settings field by field, not only by module. If EBMS hides pay rates, workers' timecards and hours, costs, margins, account balances or a whole screen from a user, IntraMind hides them from that user too, in answers, dashboard cards, lists and drafts. Changes made in EBMS normally apply within a few minutes.",
+      "Security: users on the External Access level, or on a custom level, see only what EBMS has an explicit rule for.",
+      "When EBMS hides something, IntraMind says so instead of showing \"none\". If EBMS hides some records from you, answers say they may not be the full picture.",
+      "Added: in Settings, someone who is Administrator on every EBMS module can turn IntraMind off or on for each user.",
+      "Changed: company settings are open to people who are Administrator on an EBMS module such as Payables or Payroll.",
+      "The Terms were updated, so everyone is asked to accept them once more.",
+      "Assist: a purchase order no longer says its costs match EBMS when there was no cost to compare them with, and a search that fails no longer offers to create a new record.",
+      "Fixed: IntraMind comes back online by itself if a large Windows update removes its connection files."
+    ]
+  },
+  {
+    "version": "2.0.13",
+    "changes": [
+      "IntraMind now follows your EBMS security settings field by field, not only by module. If EBMS hides pay rates, costs, margins, account balances or a whole screen from a user, IntraMind hides them from that user too, in answers, dashboard cards, lists and drafts. Changes made in EBMS apply within about a minute.",
+      "Users on the External Access level, or on a custom level, now see only what EBMS has an explicit rule for.",
+      "When EBMS hides part of an answer, IntraMind leaves that part out or says so in plain words.",
+      "Two-step sign-in is off for now while we finish testing it. There is nothing to set up, and we will let you know before it is turned on."
+    ]
+  },
+  {
+    "version": "2.0.12",
+    "changes": [
+      "Changed: if you use IntraMind with more than one company, you no longer need a separate entry in your authenticator app for each. The first time, enter the code you already use for the other company, and it works there too.",
+      "Changed: setting up two-step sign-in now goes one step at a time, with codes to scan to get the app, and signs you in as soon as you type the 6 digits. If a code doesn't work, the message says what to do.",
+      "Added: if you lose your phone, the sign-in page says who can reset it for you. Administrators are told when only one of them could do that.",
+      "Changed: Settings is tidier. Your own settings are grouped together, and administrators have separate Company and User access tabs."
+    ]
+  },
+  {
+    "version": "2.0.11",
+    "changes": [
+      "Added: two-step sign-in. After the password, IntraMind asks for a 6-digit code from an authenticator app such as Microsoft Authenticator or Google Authenticator. It is on by default, and everyone has 7 days from their first sign-in after this update to set it up. \"Remember this browser for 30 days\" is there for your own computer.",
+      "Added: Settings has an Administrator settings section. Someone who is Administrator on every EBMS module can turn IntraMind off or on for each user, reset two-step sign-in for a lost phone, and turn two-step sign-in off for the company.",
+      "Changed: the Terms cover two-step sign-in and user access, so everyone is asked to accept them again.",
+      "Changed: company settings are open to people who are Administrator on an EBMS module such as Payables or Payroll. One EBMS permission that isn't a reliable sign of an administrator no longer counts.",
+      "Added: Assist can be set up on more than one dataset, each with its own EBMS API gateway. A dataset without a gateway stays read-only.",
+      "Added: Lumetra can add a dataset to IntraMind, or remove one, without a reinstall."
+    ]
+  },
+  {
+    "version": "2.0.10",
+    "changes": [
+      "Security: on servers where IntraMind was first installed before version 1.5.6, the folder that holds its settings is now restricted to Windows administrators, the same as on newer installs."
+    ]
+  },
+  {
+    "version": "2.0.9",
+    "changes": [
+      "Fixed: if a large Windows update removes the files IntraMind uses to stay reachable online, IntraMind now restores them by itself within a few hours instead of staying offline until someone fixes it by hand."
+    ]
+  },
+  {
     "version": "2.0.8",
     "changes": [
       "Fixed: the activity log on your IntraMind server keeps days of real activity again. Routine status checks from Lumetra's monitoring are no longer written to it every 30 seconds; failed checks are still recorded."

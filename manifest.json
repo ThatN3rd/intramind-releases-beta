@@ -1,6 +1,6 @@
 {
-  "version": "2.0.8-beta",
+  "version": "2.0.14-beta",
   "zip_url": "https://raw.githubusercontent.com/ThatN3rd/intramind-releases-beta/main/intramind-release.zip",
-  "sha256": "83eacb04c524882528f90d7e186a0b7c8c408bffd5ce94d79da30a3e3980632d",
-  "whats_new": "- Fixed: the activity log on your IntraMind server keeps days of real activity again. Routine status checks from Lumetra's monitoring are no longer written to it every 30 seconds; failed checks are still recorded."
+  "sha256": "aa87a7304d56ce7843d778b2556fd8e4e5f9ae56de598d210a84097dbd1e4f34",
+  "whats_new": "- Security: IntraMind now follows your EBMS security settings field by field, not only by module. If EBMS hides pay rates, workers' timecards and hours, costs, margins, account balances or a whole screen from a user, IntraMind hides them from that user too, in answers, dashboard cards, lists and drafts. Changes made in EBMS normally apply within a few minutes.\n- Security: users on the External Access level, or on a custom level, see only what EBMS has an explicit rule for.\n- When EBMS hides something, IntraMind says so instead of showing \"none\". If EBMS hides some records from you, answers say they may not be the full picture.\n- Added: in Settings, someone who is Administrator on every EBMS module can turn IntraMind off or on for each user.\n- Changed: company settings are open to people who are Administrator on an EBMS module such as Payables or Payroll.\n- The Terms were updated, so everyone is asked to accept them once more.\n- Assist: a purchase order no longer says its costs match EBMS when there was no cost to compare them with, and a search that fails no longer offers to create a new record.\n- Fixed: IntraMind comes back online by itself if a large Windows update removes its connection files.\nHow you sign in does not change. The two-step sign-in described under earlier versions below is not turned on yet."
 }
